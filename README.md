@@ -1,58 +1,37 @@
-<h2>sickyturtlez</h2>
-
-<p>
-  unemployed dev building random things to avoid looking at job boards.<br/>
-  <sub>antonymph of the internet</sub>
-</p>
-
-<p>
+<p align="center">
   <a href="https://sickyturtlez.dpdns.org/">
-    <img src="https://img.shields.io/badge/web-sickyturtlez.dpdns.org-18181b?style=flat-square&labelColor=27272a&color=38bdf8" alt="Website" />
+    <img src="assets/hero.svg" width="100%" alt="sickyturtlez" />
   </a>
-  <img src="https://img.shields.io/badge/status-unemployed-18181b?style=flat-square&labelColor=27272a&color=f472b6" alt="Status" />
 </p>
 
 <br/>
 
-#### currently messing around with
+<p align="center">
+  <sub><b>CURRENTLY MESSING AROUND WITH</b></sub>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/namtit2932k/dubtool">dubtool</a></strong> · <a href="https://namtit2932k.github.io/dubtool/">site</a><br/>
-      <sub>Offline Windows app that dubs foreign videos into Vietnamese using local ASR &amp; TTS.</sub><br/><br/>
-      <code>Python</code> <code>PySide6</code> <code>Whisper</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/namtit2932k/discord-agy-bridge">discord-agy-bridge</a></strong><br/>
-      <sub>Discord AI assistant &amp; automation hub with zero <code>node_modules</code>, because I enjoy suffering.</sub><br/><br/>
-      <code>Node.js</code> <code>Discord</code> <code>Automation</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/namtit2932k/project-x">project-x</a></strong><br/>
-      <sub>2D turn-based tactical RPG where how you fight matters as much as winning.</sub><br/><br/>
-      <code>Godot 4</code> <code>GDScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/namtit2932k/neon-sin">neon-sin</a></strong><br/>
-      <sub>2D cyberpunk side-scroller set in a neon city full of humanoid animal people.</sub><br/><br/>
-      <code>Godot 4</code> <code>GDScript</code>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/namtit2932k/dubtool"><img src="assets/card-dubtool.svg" width="49%" alt="dubtool" /></a>
+  <a href="https://github.com/namtit2932k/discord-agy-bridge"><img src="assets/card-discord-agy-bridge.svg" width="49%" alt="discord-agy-bridge" /></a>
+  <br/>
+  <a href="https://github.com/namtit2932k/project-x"><img src="assets/card-project-x.svg" width="49%" alt="project-x" /></a>
+  <a href="https://github.com/namtit2932k/neon-sin"><img src="assets/card-neon-sin.svg" width="49%" alt="neon-sin" /></a>
+</p>
 
 <br/>
 
-#### tools I usually reach for
+<p align="center">
+  <sub><b>TOOLS I USUALLY REACH FOR</b></sub>
+</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts,godot,react,nodejs,sass,cs,git,vercel&theme=dark" height="36" alt="Tech Stack" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,godot,react,nodejs,sass,cs,git,vercel&theme=dark" height="40" alt="Tech Stack" />
 </p>
 
 <br/>
 
 ---
 
-<sub>if you're hiring (or just want to say hi): <a href="https://sickyturtlez.dpdns.org/">sickyturtlez.dpdns.org</a></sub>
+<p align="center">
+  <sub>if you're hiring (or just want to say hi): <a href="https://sickyturtlez.dpdns.org/">sickyturtlez.dpdns.org</a></sub>
+</p>
