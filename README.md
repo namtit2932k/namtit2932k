@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://sickyturtlez.dpdns.org/">
-    <img src="assets/hero.svg?v=2" width="100%" alt="sickyturtlez" />
+    <img src="assets/banner.svg" width="100%" alt="sickyturtlez" />
   </a>
 </p>
 
