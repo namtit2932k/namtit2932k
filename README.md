@@ -1,48 +1,58 @@
-<!-- 🌊 Cute Wavy Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:fad0c4,100:a18cd1&height=210&section=header&text=sickyturtlez%20🐢&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=✨%20antonymph%20of%20the%20internet%20✨&descSize=18&descAlignY=62&animation=twinkling" alt="sickyturtlez banner" />
+<h2>sickyturtlez</h2>
+
+<p>
+  unemployed dev building random things to avoid looking at job boards.<br/>
+  <sub>antonymph of the internet</sub>
 </p>
 
-### 🐢 Who is this broke, unemployed little turtle?
+<p>
+  <a href="https://sickyturtlez.dpdns.org/">
+    <img src="https://img.shields.io/badge/web-sickyturtlez.dpdns.org-18181b?style=flat-square&labelColor=27272a&color=38bdf8" alt="Website" />
+  </a>
+  <img src="https://img.shields.io/badge/status-unemployed-18181b?style=flat-square&labelColor=27272a&color=f472b6" alt="Status" />
+</p>
 
-```yaml
-alias: "sickyturtlez (aka namtit2932k)"
-status: "unemployed (open to work, food, or emotional support 🥺)"
-vibe: "antonymph of the internet 🧚‍♀️⚡"
-powered_by: ["instant noodles 🍜", "free-tier APIs 💸", "pure delusion ✨"]
-net_worth: "$0.00 (but spiritually rich in side-projects 📉)"
-```
+<br/>
+
+#### currently messing around with
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/namtit2932k/dubtool">dubtool</a></strong> · <a href="https://namtit2932k.github.io/dubtool/">site</a><br/>
+      <sub>Offline Windows app that dubs foreign videos into Vietnamese using local ASR &amp; TTS.</sub><br/><br/>
+      <code>Python</code> <code>PySide6</code> <code>Whisper</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/namtit2932k/discord-agy-bridge">discord-agy-bridge</a></strong><br/>
+      <sub>Discord AI assistant &amp; automation hub with zero <code>node_modules</code>, because I enjoy suffering.</sub><br/><br/>
+      <code>Node.js</code> <code>Discord</code> <code>Automation</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/namtit2932k/project-x">project-x</a></strong><br/>
+      <sub>2D turn-based tactical RPG where how you fight matters as much as winning.</sub><br/><br/>
+      <code>Godot 4</code> <code>GDScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/namtit2932k/neon-sin">neon-sin</a></strong><br/>
+      <sub>2D cyberpunk side-scroller set in a neon city full of humanoid animal people.</sub><br/><br/>
+      <code>Godot 4</code> <code>GDScript</code>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+#### tools I usually reach for
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,godot,react,nodejs,sass,cs,git,vercel&theme=dark" height="36" alt="Tech Stack" />
+</p>
+
+<br/>
 
 ---
 
-### 🧰 Magic Toolbox & Tech Toys
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,godot,react,nodejs,sass,cs,git,vercel,vscode&perline=11" alt="Tech Stack Icons" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Game%20Dev-Godot%204-478CBF?style=flat-square&logo=godotengine&logoColor=white" />
-  <img src="https://img.shields.io/badge/Desktop%20Apps-PySide6%20%2F%20Qt-41CD52?style=flat-square&logo=qt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Local%20AI-ASR%20%26%20TTS-FF8FAB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Bots-Discord%20Automation-5865F2?style=flat-square&logo=discord&logoColor=white" />
-  <img src="https://img.shields.io/badge/Web%20%26%20Mobile-React%20%2F%20React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-</p>
-
----
-
-### 📊 Proof I'm Not Just Lying in Bed All Day
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=namtit2932k&theme=tokyonight&hide_border=true&background=1a1b27&ring=ff9a9e&fire=c084fc&currStreakLabel=ff9a9e" alt="GitHub Streak" />
-</p>
-
----
-
-<!-- 🌈 Cute Wavy Footer -->
-<p align="center">
-  <sub>Made with 🐢 + 🍜 + tears of an unemployed dev · Hire me (or send snacks) via <a href="https://linktr.ee/sickyturtlez">Linktree</a> 🥺</sub>
-</p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a18cd1,50:fad0c4,100:ff9a9e&height=110&section=footer" alt="Footer Wave" />
-</p>
+<sub>if you're hiring (or just want to say hi): <a href="https://sickyturtlez.dpdns.org/">sickyturtlez.dpdns.org</a></sub>
