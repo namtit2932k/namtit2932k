@@ -1,0 +1,40 @@
+{
+  "name": "sickyturtlez",
+  "tagline": "unemployed dev building random things to avoid looking at job boards.",
+  "subtitle": "antonymph of the internet",
+  "website": "https://sickyturtlez.dpdns.org/",
+  "websiteLabel": "sickyturtlez.dpdns.org",
+  "status": "unemployed",
+  "skills": "py,kotlin,js,ts,godot,react,nodejs,sass,cs,git,vercel",
+  "footerText": "if you're hiring (or just want to say hi):",
+  "projects": [
+    {
+      "name": "dubtool",
+      "repo": "https://github.com/namtit2932k/dubtool",
+      "description": "Offline Windows app that dubs foreign videos into Vietnamese using local ASR & TTS.",
+      "tags": ["Python", "PySide6", "Whisper"],
+      "accent": "#38bdf8"
+    },
+    {
+      "name": "nichee",
+      "repo": "https://github.com/namtit2932k/nichee",
+      "description": "Simple, fast offline music player for Android. No ads, no accounts, under 4 MB.",
+      "tags": ["Kotlin", "Compose", "Media3"],
+      "accent": "#d9a690"
+    },
+    {
+      "name": "discord-agy-bridge",
+      "repo": "https://github.com/namtit2932k/discord-agy-bridge",
+      "description": "Discord AI assistant & automation hub with zero node_modules, because I enjoy suffering.",
+      "tags": ["Node.js", "Discord", "Automation"],
+      "accent": "#818cf8"
+    },
+    {
+      "name": "neon-sin",
+      "repo": "https://github.com/namtit2932k/neon-sin",
+      "description": "2D cyberpunk side-scroller set in a neon city full of humanoid animal people.",
+      "tags": ["Godot 4", "GDScript"],
+      "accent": "#f472b6"
+    }
+  ]
+}
